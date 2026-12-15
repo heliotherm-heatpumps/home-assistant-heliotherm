@@ -1,0 +1,64 @@
+name: Bug report
+description: Report an unexpected result in the Heliotherm integration.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Omit serial numbers, addresses, tokens and customer data.
+        For vulnerabilities, [report privately](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/security/advisories/new).
+  - type: input
+    id: model
+    attributes:
+      label: "Heat pump model"
+      description: "Model designation only. Do not include the serial number."
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: "Controller version"
+      description: "Include the controller type and software version if known."
+    validations:
+      required: false
+  - type: input
+    id: rcg
+    attributes:
+      label: "RCG firmware version"
+      description: "Remote Control Gateway firmware, if used."
+    validations:
+      required: false
+  - type: input
+    id: ha_version
+    attributes:
+      label: "Home Assistant version"
+      description: "Enter the Home Assistant Core version."
+    validations:
+      required: true
+  - type: input
+    id: integration_version
+    attributes:
+      label: "Integration version"
+      description: "Enter a release number or Git commit."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "What did you do, and how often does the problem occur?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+      description: "What did you expect to see?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior"
+      description: "Describe what happened. Include only relevant, anonymized error messages."
+    validations:
+      required: true
