@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a use case for your Heliotherm heat pump in Home Assistant.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Omit serial numbers, addresses, tokens and customer data.
+        For vulnerabilities, [report privately](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/security/advisories/new).
+  - type: textarea
+    id: use_case
+    attributes:
+      label: "What would you like to do?"
+      description: "Describe the task and why it matters in your installation."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "What should Home Assistant show or do?"
+      description: "Give an example of a sensor, dashboard or automation."
+    validations:
+      required: true
+  - type: input
+    id: equipment
+    attributes:
+      label: "Equipment and firmware"
+      description: "List relevant heat pump, controller and RCG models or versions, if known."
+    validations:
+      required: false
+  - type: textarea
+    id: workaround
+    attributes:
+      label: "Current workaround"
+      description: "Explain how you handle this today, if applicable."
+    validations:
+      required: false
