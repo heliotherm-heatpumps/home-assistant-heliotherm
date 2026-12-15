@@ -1,5 +1,7 @@
 # Heliotherm heat pumps for Home Assistant
 
+[Deutsch](README.de.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Discussions](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/discussions)
+
 This is Heliotherm’s repository for connecting our heat pumps to [Home Assistant](https://www.home-assistant.io/).
 
 ## Project status
